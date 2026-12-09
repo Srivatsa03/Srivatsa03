@@ -1,58 +1,38 @@
 {
-  "_comment": "Featured repos, in README order. Stars/forks/language come live from the API on every run; the description here overrides the repo's GitHub description.",
+  "_comment": "Featured repos, in README order. Language and stars come live from the API; stars show only at 10+. description overrides the GitHub description; highlight is the headline result shown bottom-right.",
   "projects": [
+    {
+      "repo": "smcp-gateway",
+      "language": "Python",
+      "description": "Checks every tool call an AI agent makes over MCP. Built from a research paper that shipped no code, then tested with three real LLMs across 405 runs.",
+      "highlight": "harmful runs: 39 → 0"
+    },
+    {
+      "repo": "rag-redteam",
+      "description": "Eval tool for RAG pipelines. Measures how often injected instructions and document leaks get through, with confidence intervals, and fails CI when it gets worse.",
+      "highlight": "on PyPI"
+    },
+    {
+      "repo": "kubemend",
+      "description": "Fixes broken Kubernetes apps without holding cluster credentials. Its only write is a git commit, so any fix it makes can be undone with git revert.",
+      "highlight": "bad fix undone in 76 s"
+    },
     {
       "repo": "psbayes-artifact",
       "title": "PSBayes (ICSE 2027)",
       "language": "Python",
-      "description": "Artifact for my first-author paper, accepted at ICSE 2027: a per-seed Bayesian estimator of the risk left in a fuzzing campaign, with the raw FuzzBench data and notebook."
-    },
-    {
-      "repo": "rag-redteam",
-      "description": "Red-teams RAG pipelines for the attacks eval frameworks miss: indirect prompt injection, source-document leakage, and cross-document smuggling. Runs as a CLI and a CI gate."
-    },
-    {
-      "repo": "smcp-gateway",
-      "language": "Python",
-      "description": "Reference implementation of the SMCP paper: a security gateway for MCP tool calls. Real LLM agents' successful attacks fell from 39 of 105 to 0."
-    },
-    {
-      "repo": "minja-repro",
-      "description": "An independent reimplementation of MINJA, a query-only memory-injection attack on LLM agents, with recomputed confidence intervals and a first real-model run."
-    },
-    {
-      "repo": "kubemend",
-      "description": "Kubernetes remediation with no cluster credentials. Its only write is a git commit, so undoing a fix is git revert. Six typed, reversible actions behind a policy gate."
+      "description": "Estimates how much risk is left in a fuzzing campaign, so you know when testing is done. Code and data for my first-author ICSE 2027 paper.",
+      "highlight": "~24 points lower error"
     },
     {
       "repo": "ECI-Pipeline",
-      "description": "Watches Android security, CVE and policy feeds, diffs what changed, and turns the significant changes into cited risk tickets. Team capstone with TransUnion."
+      "description": "LLM pipeline that watches 14 live Android platform, CVE and policy feeds, works out what actually changed, and writes cited tickets. Capstone with TransUnion.",
+      "highlight": "91.6% top-1 retrieval"
     },
     {
       "repo": "Chain-of-Thought-on-CLEVR",
-      "description": "BLIP-2 + LoRA on CLEVR. Fine-tuning lifted accuracy from 8.75% zero-shot to 45.95%, and chain-of-thought supervision hurt on long reasoning chains."
-    },
-    {
-      "repo": "Counterfactual_Fact_Checking",
-      "description": "How small local LLMs verify FEVER claims with and without evidence, and how often hand-written counterfactuals fool them. Team course project."
-    },
-    {
-      "repo": "Movie-Recommendation",
-      "description": "Team MLOps project: an SVD++ recommender on FastAPI with model routing, per-request provenance logging, data checks and CI.",
-      "language": "Python"
-    },
-    {
-      "repo": "End-to-End-Kubernetes-Three-Tier-DevSecOps-Project",
-      "description": "My Terraform, Jenkins, SonarQube, Trivy and ECR pipeline deploying a community three-tier app to AWS EKS behind an ALB ingress.",
-      "title": "DevSecOps on AWS EKS"
-    },
-    {
-      "repo": "WuzzyFuzz-03",
-      "description": "A fuzzy-logic language embedded in Scala 3: fuzzy sets, gates, immutable scopes, classes and partial evaluation."
-    },
-    {
-      "repo": "Telegram-MTproto2.0",
-      "description": "A chat app with MTProto 2.0-style server-side encryption and an end-to-end encrypted Diffie-Hellman secret chat in the browser."
+      "description": "Fine-tuned BLIP-2 with LoRA to test when chain-of-thought helps a small vision-language model reason about scenes, and when it hurts.",
+      "highlight": "8.75% → 45.95%"
     }
   ]
 }

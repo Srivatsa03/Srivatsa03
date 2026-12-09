@@ -1,119 +1,45 @@
 <div align="center">
 
-<!-- PORTRAIT - colored dot-matrix cutout, subject only, reveals top-to-bottom on load.
-     Regenerate:
+<!-- Dot-matrix portrait. Regenerate:
        rembg i assets/profile.jpg assets/profile-cutout.png
        python scripts/dotify.py assets/profile-cutout.png -o assets/portrait --cols 110 --equalize --detail 0.6 --color --reveal -->
-<img src="assets/portrait-hd.svg" width="300" alt="Srivatsa Kamballa, rendered as a dot matrix">
+<img src="assets/portrait-hd.svg" width="200" alt="Srivatsa Kamballa">
+
+### Srivatsa Kamballa
+
+AI engineer. I build AI agents, and the evals that prove they work.
+
+[skamballa.dev](https://www.skamballa.dev) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/srivatsa-kamballa) &nbsp;·&nbsp; [Email](mailto:srivatsakamballa02@gmail.com) &nbsp;·&nbsp; Chicago
+
+</div>
 
 <br>
 
-<!-- NAME / TAGLINE - animated typing -->
-<a href="https://github.com/Srivatsa03">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=39D353&center=true&vCenter=true&width=580&lines=Srivatsa+Kamballa;Platform+%2B+AI+Engineer;First-author+paper+at+ICSE+2027;10+merged+open-source+PRs;AWS+Certified+Solutions+Architect" alt="typing banner">
-</a>
+Most agent demos work once. My work is finding out whether they work every time, which means real models, a few hundred runs, and numbers with confidence intervals instead of a screenshot.
+
+Lately that's been [smcp-gateway](https://github.com/Srivatsa03/smcp-gateway), which checks every tool call an agent makes, and [rag-redteam](https://github.com/Srivatsa03/rag-redteam), an eval tool for RAG pipelines that runs in CI. Before that I built document retrieval for CCC Intelligent Solutions, and worked on fuzzing research at UIC that became a first-author paper at ICSE 2027.
+
+I also fix bugs in the libraries most AI apps run on.
 
 <br>
 
-<!-- SOCIALS -->
-<a href="https://linkedin.com/in/srivatsa-kamballa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:srivatsakamballa02@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://srivatsa-kamballa.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-<a href="https://github.com/Srivatsa03"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-
-</div>
-
----
-
-## `~/` whoami
-
-```console
-$ cat about.txt
-```
-
-Hi, I'm **Srivatsa Kamballa**. I build the unglamorous half of software: the pipelines, the infrastructure, and the AI systems that have to keep working after the demo crowd goes home. Most of what I do lives in the gap between "it runs on my machine" and "it survives production at 3am."
-
-- First-author paper **accepted at ICSE 2027**: *A Bayesian Approach to Estimating Residual Risk of Fuzzing* ([artifact](https://github.com/Srivatsa03/psbayes-artifact), [write-up](https://srivatsa-kamballa.vercel.app/projects/psbayes))
-- Currently building **[rag-redteam](https://github.com/Srivatsa03/rag-redteam)**, **[mcp-snitch](https://github.com/Srivatsa03/mcp-snitch)** (session-level MCP attack detection), and **[minja-repro](https://github.com/Srivatsa03/minja-repro)** (reimplementing a no-code LLM-agent attack paper)
-- Portfolio: **[srivatsa-kamballa.vercel.app](https://srivatsa-kamballa.vercel.app)**
-- MS Computer Science **@ University of Illinois Chicago** (GPA 3.88)
-- Open to full-time **Software**, **Platform / Infrastructure**, and **AI Engineering** roles across the US
-- Fun fact: **I fix the bugs everyone else scrolled past** in libraries you already import (10 merged PRs across Pydantic, LiteLLM, LlamaIndex, Haystack)
-
-<br>
-
-<div align="center">
-
-## `~/` toolbox
-
-<img src="https://skillicons.dev/icons?i=py,ts,fastapi,pytorch,docker,kubernetes,aws,terraform&perline=8" alt="tech stack">
-
-</div>
-
----
-
-<div align="center">
-
-## `~/` language radar
-
-<!-- Live radar from real language byte counts across the public repos -->
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/radar-langs-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
-  <img src="assets/radar-langs-dark.svg" width="440" alt="language radar chart">
+  <source media="(prefers-color-scheme: dark)"  srcset="assets/strip-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/strip-light.svg">
+  <img src="assets/strip-dark.svg" width="100%" alt="10 merged PRs in LiteLLM, LlamaIndex, Pydantic and Haystack. First-author ICSE 2027 paper. 405 real-model agent runs behind smcp-gateway.">
 </picture>
 
-</div>
+### Selected work
 
----
-
-<div align="center">
-
-## `~/` contribution calendar
-
-<!-- 3D isometric calendar, generated by scripts/isocal.py from live contribution data -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/isocal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/isocal-light.svg">
-  <img src="assets/isocal-dark.svg" width="90%" alt="3D isometric contribution calendar">
-</picture>
-
-<br><br>
-
-<!-- Snake eats the contribution graph - produced on the output branch by snake.yml -->
-<img src="https://raw.githubusercontent.com/Srivatsa03/Srivatsa03/output/github-snake-dark.svg" width="100%" alt="snake eating the contribution graph">
-
-</div>
-
----
-
-<div align="center">
-
-## `~/` the numbers
-
-<!-- Self-drawn cards by scripts/cards.py: never depend on a shared public instance -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/card-stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-stats-light.svg">
-  <img src="assets/card-stats-dark.svg" width="480" alt="GitHub statistics">
-</picture>
-
-</div>
-
----
-
-<div align="center">
-
-## `~/` selected work
-
+<!-- Cards are drawn by scripts/cards.py from assets/projects.json and refreshed weekly. -->
 <table>
 <tr>
 <td>
-  <a href="https://github.com/Srivatsa03/psbayes-artifact">
+  <a href="https://github.com/Srivatsa03/smcp-gateway">
     <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-psbayes-artifact-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-psbayes-artifact-light.svg">
-      <img src="assets/card-psbayes-artifact-dark.svg" width="420" alt="PSBayes (ICSE 2027)">
+      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-smcp-gateway-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-smcp-gateway-light.svg">
+      <img src="assets/card-smcp-gateway-dark.svg" width="420" alt="smcp-gateway">
     </picture>
   </a>
 </td>
@@ -129,26 +55,6 @@ Hi, I'm **Srivatsa Kamballa**. I build the unglamorous half of software: the pip
 </tr>
 <tr>
 <td>
-  <a href="https://github.com/Srivatsa03/smcp-gateway">
-    <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-smcp-gateway-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-smcp-gateway-light.svg">
-      <img src="assets/card-smcp-gateway-dark.svg" width="420" alt="smcp-gateway">
-    </picture>
-  </a>
-</td>
-<td>
-  <a href="https://github.com/Srivatsa03/minja-repro">
-    <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-minja-repro-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-minja-repro-light.svg">
-      <img src="assets/card-minja-repro-dark.svg" width="420" alt="minja-repro">
-    </picture>
-  </a>
-</td>
-</tr>
-<tr>
-<td>
   <a href="https://github.com/Srivatsa03/kubemend">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-kubemend-dark.svg">
@@ -158,6 +64,17 @@ Hi, I'm **Srivatsa Kamballa**. I build the unglamorous half of software: the pip
   </a>
 </td>
 <td>
+  <a href="https://github.com/Srivatsa03/psbayes-artifact">
+    <picture>
+      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-psbayes-artifact-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-psbayes-artifact-light.svg">
+      <img src="assets/card-psbayes-artifact-dark.svg" width="420" alt="PSBayes (ICSE 2027)">
+    </picture>
+  </a>
+</td>
+</tr>
+<tr>
+<td>
   <a href="https://github.com/Srivatsa03/ECI-Pipeline">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-ECI-Pipeline-dark.svg">
@@ -166,8 +83,6 @@ Hi, I'm **Srivatsa Kamballa**. I build the unglamorous half of software: the pip
     </picture>
   </a>
 </td>
-</tr>
-<tr>
 <td>
   <a href="https://github.com/Srivatsa03/Chain-of-Thought-on-CLEVR">
     <picture>
@@ -177,87 +92,33 @@ Hi, I'm **Srivatsa Kamballa**. I build the unglamorous half of software: the pip
     </picture>
   </a>
 </td>
-<td>
-  <a href="https://github.com/Srivatsa03/Counterfactual_Fact_Checking">
-    <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-Counterfactual_Fact_Checking-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-Counterfactual_Fact_Checking-light.svg">
-      <img src="assets/card-Counterfactual_Fact_Checking-dark.svg" width="420" alt="Counterfactual_Fact_Checking">
-    </picture>
-  </a>
-</td>
-</tr>
-<tr>
-<td>
-  <a href="https://github.com/Srivatsa03/Movie-Recommendation">
-    <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-Movie-Recommendation-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-Movie-Recommendation-light.svg">
-      <img src="assets/card-Movie-Recommendation-dark.svg" width="420" alt="Movie-Recommendation">
-    </picture>
-  </a>
-</td>
-<td>
-  <a href="https://github.com/Srivatsa03/End-to-End-Kubernetes-Three-Tier-DevSecOps-Project">
-    <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-End-to-End-Kubernetes-Three-Tier-DevSecOps-Project-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-End-to-End-Kubernetes-Three-Tier-DevSecOps-Project-light.svg">
-      <img src="assets/card-End-to-End-Kubernetes-Three-Tier-DevSecOps-Project-dark.svg" width="420" alt="DevSecOps on AWS EKS">
-    </picture>
-  </a>
-</td>
-</tr>
-<tr>
-<td>
-  <a href="https://github.com/Srivatsa03/WuzzyFuzz-03">
-    <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-WuzzyFuzz-03-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-WuzzyFuzz-03-light.svg">
-      <img src="assets/card-WuzzyFuzz-03-dark.svg" width="420" alt="WuzzyFuzz-03">
-    </picture>
-  </a>
-</td>
-<td>
-  <a href="https://github.com/Srivatsa03/Telegram-MTproto2.0">
-    <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-Telegram-MTproto2.0-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-Telegram-MTproto2.0-light.svg">
-      <img src="assets/card-Telegram-MTproto2.0-dark.svg" width="420" alt="Telegram-MTproto2.0">
-    </picture>
-  </a>
-</td>
 </tr>
 </table>
 
-<sub>Each one has a full write-up (how it works, the tradeoffs, what broke, and measured results) at <a href="https://srivatsa-kamballa.vercel.app/projects">srivatsa-kamballa.vercel.app/projects</a>.</sub>
+Write-ups with the full results are on [skamballa.dev/projects](https://www.skamballa.dev/projects).
 
-</div>
+### Open source
 
----
+Those forks of LiteLLM, LlamaIndex, Pydantic and Haystack are where the fixes were made. 10 merged so far.
 
-## `~/` open source
+| Project | What I changed | PR |
+|---|---|---|
+| LiteLLM | Added off-peak pricing, so models can charge less at certain hours. A core maintainer built on my branch and merged it. | [#31725](https://github.com/BerriAI/litellm/pull/31725) |
+| LiteLLM | Fixed requests being billed twice when they used both cached and image tokens. | [#37407](https://github.com/BerriAI/litellm/pull/37407) |
+| LiteLLM | Fixed one Amazon model being priced 10x too high in everyone's cost reports. | [#29693](https://github.com/BerriAI/litellm/pull/29693) |
+| LiteLLM | Stopped secrets of 8 characters or fewer from showing up in plain text in logs. | [#30764](https://github.com/BerriAI/litellm/pull/30764) |
+| LlamaIndex | Fixed upserts silently dropping every chunk of a document except the last. | [#22133](https://github.com/run-llama/llama_index/pull/22133) |
+| LlamaIndex | Fixed search crashing on documents with no metadata. | [#22773](https://github.com/run-llama/llama_index/pull/22773) |
+| Pydantic | Fixed a `json_schema_extra` setting being dropped when a callable followed it. Approved by a core maintainer. | [#13374](https://github.com/pydantic/pydantic/pull/13374) |
+| Haystack | Removed false error logs on empty inputs, and wrote the OpenSearch and Elasticsearch SQL retriever docs. | [#11670](https://github.com/deepset-ai/haystack/pull/11670) [#11543](https://github.com/deepset-ai/haystack/pull/11543) [#11494](https://github.com/deepset-ai/haystack/pull/11494) |
 
-Those repos that look like forks of **LiteLLM**, **LlamaIndex**, **Pydantic**, and **Haystack**? That's where I actually fixed things. **10 merged, 4 open** so far.
+In review: per-team token budgets for the LiteLLM proxy ([#45970](https://github.com/BerriAI/litellm/pull/45970)), a cost-routing fix in LiteLLM ([#38164](https://github.com/BerriAI/litellm/pull/38164)), and a DSPy parser fix ([#9942](https://github.com/stanfordnlp/dspy/pull/9942)).
 
-- **[LiteLLM](https://github.com/BerriAI/litellm/pull/31725)** (57k star): shipped time-based off-peak pricing in the cost engine, a backward-compatible feature on a core billing path. Caught an equal-ended window silently billing standard rates around the clock, and escalated the schema to maintainers rather than guess. *PR #31725, +1,039/-25, merged.*
-- **[LiteLLM](https://github.com/BerriAI/litellm/pull/37407)** (57k star): fixed double-billing when cached and image tokens overlapped on multimodal requests. *PR #37407, merged.*
-- **[LlamaIndex](https://github.com/run-llama/llama_index/pull/22133)** (51k star): silent data loss where all but the last chunk of a document was dropped on upsert. *PR #22133, merged.*
-- **[Pydantic](https://github.com/pydantic/pydantic/pull/13374)** (28k star): a `json_schema_extra` dict was silently dropped, and schema generation could crash, when a callable followed it in an `Annotated` type. *PR #13374, merged, maintainer-approved.*
-- **[LiteLLM](https://github.com/BerriAI/litellm/pull/30764)** (57k star): a masker leaked short secrets (8 chars or fewer) into logs and the admin UI. *PR #30764, merged.*
-- **[Haystack](https://github.com/deepset-ai/haystack/pull/11670)** (26k star): silenced noisy ERROR logs on empty inputs, plus authored the OpenSearch and Elasticsearch SQL-retriever docs. *PR #11670, #11543, #11494, merged.*
+### Background
 
-Plus the 10x embedding-pricing fix (#29693), a None-metadata crash fix in LlamaIndex (#22773), and 4 open PRs across **LiteLLM** and **DSPy**, including **[per-team token budgets](https://github.com/BerriAI/litellm/pull/45970)** for the LiteLLM proxy, a feature built to mirror its dollar budgets.
+- MS in Computer Science, University of Illinois Chicago
+- Kamballa, S., et al. *A Bayesian Approach to Estimating Residual Risk of Fuzzing.* ICSE 2027, to appear.
+- AWS Certified Solutions Architect
+- Co-inventor on a granted Indian patent for an automated library check-in system (2023)
 
----
-
-<div align="center">
-
-## `~/` one patent, for the curious
-
-<sub>**Book Issue Management System for Libraries** (IP India, granted Nov 2023, co-invented): AI cameras, RFID, and automated access control for hands-off library check-in and return.</sub>
-
-<br><br>
-
-<sub>`$ logout` &nbsp;&middot;&nbsp; built to survive 3am &nbsp;&middot;&nbsp; thanks for scrolling</sub>
-
-</div>
+**Usually working in** Python, TypeScript, FastAPI, LangGraph, LlamaIndex, PyTorch, Docker, Kubernetes, AWS
