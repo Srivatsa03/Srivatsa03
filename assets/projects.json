@@ -1,5 +1,5 @@
 {
-  "_comment": "Featured repos, in README order. Language and stars come live from the API; stars show only at 10+. description overrides the GitHub description; highlight is the headline result shown bottom-right.",
+  "_comment": "Repos that get a card, in README order. The README shows the first six; the rest are used by project pages on skamballa.dev, so keep them. Language and stars come live from the API; stars show at 10+. highlight is the headline result shown bottom-right.",
   "projects": [
     {
       "repo": "smcp-gateway",
@@ -33,6 +33,22 @@
       "repo": "Chain-of-Thought-on-CLEVR",
       "description": "Fine-tuned BLIP-2 with LoRA to test when chain-of-thought helps a small vision-language model reason about scenes, and when it hurts.",
       "highlight": "8.75% → 45.95%"
+    },
+    {
+      "repo": "shipjack",
+      "description": "An online store AI shopping agents can buy from, with its own AI shopping assistant. LangGraph agents, human approval on every payment, Stripe test mode.",
+      "highlight": "3 → 60 purchases/s"
+    },
+    {
+      "repo": "Counterfactual_Fact_Checking",
+      "description": "How well small local LLMs check FEVER claims with and without evidence, and how easily hand-written counterfactuals fool them. Team course project.",
+      "highlight": "65.9% → 96.4% with evidence"
+    },
+    {
+      "repo": "Movie-Recommendation",
+      "language": "Python",
+      "description": "Team MLOps project: an SVD++ recommender served through FastAPI with model routing, per-request provenance logging, data checks and CI.",
+      "highlight": "312 of 316 calls traced"
     }
   ]
 }
