@@ -9,7 +9,7 @@
 
 AI engineer. I build AI agents, and the evals that prove they work.
 
-[skamballa.dev](https://www.skamballa.dev) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/srivatsa-kamballa) &nbsp;·&nbsp; [Email](mailto:srivatsakamballa02@gmail.com) &nbsp;·&nbsp; Chicago
+[skamballa.dev](https://www.skamballa.dev/?r=github) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/srivatsa-kamballa) &nbsp;·&nbsp; [Email](mailto:srivatsakamballa02@gmail.com) &nbsp;·&nbsp; Chicago
 
 </div>
 
@@ -95,7 +95,7 @@ I also fix bugs in the libraries most AI apps run on.
 </tr>
 </table>
 
-Write-ups with the full results are on [skamballa.dev/projects](https://www.skamballa.dev/projects).
+Write-ups with the full results are on [skamballa.dev/projects](https://www.skamballa.dev/projects?r=github).
 
 ### Open source
 
