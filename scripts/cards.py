@@ -33,12 +33,12 @@ UA = {"User-Agent": "cards.py"}
 
 THEMES = {
     "dark": {
-        "bg": "#0d1117", "border": "#30363d", "title": "#39d353",
+        "bg": "#0d1117", "border": "#30363d", "title": "#58a6ff",
         "text": "#c9d1d9", "muted": "#8b949e", "value": "#e6edf3",
         "accent": "#39d353",
     },
     "light": {
-        "bg": "#ffffff", "border": "#d0d7de", "title": "#1a7f37",
+        "bg": "#ffffff", "border": "#d0d7de", "title": "#0969da",
         "text": "#1f2328", "muted": "#57606a", "value": "#1f2328",
         "accent": "#1a7f37",
     },
@@ -269,14 +269,20 @@ def render_repo(repo, theme):
         )
         x += 15 + text_width(repo["language"], 11) + 18
 
-    for path, count in ((ICON_STAR, repo.get("stars", 0)),
-                        (ICON_FORK, repo.get("forks", 0))):
-        out.append(icon(path, x, fy - 11, 12, c["muted"]))
+    # Stars only when there are enough to mean something; otherwise the card
+    # shows the project's headline result from projects.json.
+    if repo.get("stars", 0) >= 10:
+        out.append(icon(ICON_STAR, x, fy - 11, 12, c["muted"]))
         out.append(
             f'<text x="{x + 17}" y="{fy}" font-size="11" fill="{c["muted"]}">'
-            f'{count}</text>'
+            f'{repo["stars"]}</text>'
         )
-        x += 17 + text_width(str(count), 11) + 18
+        x += 17 + text_width(str(repo["stars"]), 11) + 18
+    if repo.get("highlight"):
+        out.append(
+            f'<text x="{W - pad}" y="{fy}" font-size="11.5" font-weight="600" '
+            f'text-anchor="end" fill="{c["value"]}">{esc(repo["highlight"])}</text>'
+        )
 
     return frame(W, H, c, "".join(out), f'{repo["name"]} repository card')
 
@@ -344,6 +350,7 @@ def main(argv=None):
             "language": entry.get("language") or src.get("language"),
             "stars": src["stargazers_count"],
             "forks": src["forks_count"],
+            "highlight": entry.get("highlight"),
         }
         for theme in ("dark", "light"):
             dest = args.out / f"card-{src['name']}-{theme}.svg"
